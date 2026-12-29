@@ -1,0 +1,4 @@
+kaitaistruct~=0.11.0
+pyfatfs==1.1.0
+fs==2.4.16
+setuptools<82  # pkg_resources (fs dependency)
